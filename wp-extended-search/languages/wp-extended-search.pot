@@ -1,18 +1,18 @@
-# Copyright (C) 2025 5um17
+# Copyright (C) 2026 5um17
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Extended Search 2.2.1\n"
+"Project-Id-Version: WP Extended Search 2.3.0\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/wp-extended-search\n"
-"POT-Creation-Date: 2025-04-20 19:13:31+00:00\n"
+"POT-Creation-Date: 2026-12-23 07:47:45+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"X-Generator: grunt-wp-i18n 1.0.3\n"
+"X-Generator: grunt-wp-i18n 1.0.4\n"
 
 #: includes/admin/class-wpes-admin.php:53
 #: includes/admin/class-wpes-admin.php:54
@@ -27,140 +27,140 @@ msgstr ""
 msgid "Search Settings"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:72
-#: includes/admin/class-wpes-admin.php:691
+#: includes/admin/class-wpes-admin.php:73
+#: includes/admin/class-wpes-admin.php:692
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:80
+#: includes/admin/class-wpes-admin.php:81
 msgid "Save Changes"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:82
+#: includes/admin/class-wpes-admin.php:83
 msgid "Reset to WP default"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:85
+#: includes/admin/class-wpes-admin.php:86
 msgid "Disable WPES for global search"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:88
+#: includes/admin/class-wpes-admin.php:89
 msgid "Enable WPES for global search"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:107
+#: includes/admin/class-wpes-admin.php:108
 msgid "Select Fields to include in WordPress default Search"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:109
+#: includes/admin/class-wpes-admin.php:110
 msgid "Media Search Settings"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:111
+#: includes/admin/class-wpes-admin.php:112
 msgid "Miscellaneous Settings"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:113
+#: includes/admin/class-wpes-admin.php:114
 msgid ""
 "WPES is disabled for global WordPress search. Select setting name to manage "
 "other search settings."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:117
 #: includes/admin/class-wpes-admin.php:118
+#: includes/admin/class-wpes-admin.php:119
 #: includes/admin/class-wpes-settings-cpt.php:38
 msgid "Setting Name"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:122
+#: includes/admin/class-wpes-admin.php:123
 msgid "WooCommerce"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:125
+#: includes/admin/class-wpes-admin.php:126
 msgid "General Search Setting"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:126
+#: includes/admin/class-wpes-admin.php:127
 msgid "Select Meta Key Names"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:127
+#: includes/admin/class-wpes-admin.php:128
 msgid "Select Taxonomies"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:128
+#: includes/admin/class-wpes-admin.php:129
 msgid "Author Setting"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:129
+#: includes/admin/class-wpes-admin.php:130
 msgid "Select Post Types"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:130
+#: includes/admin/class-wpes-admin.php:131
 msgid "Terms Relation Type"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:133
+#: includes/admin/class-wpes-admin.php:134
 msgid "Match the search term exactly"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:135
+#: includes/admin/class-wpes-admin.php:136
 msgid "Select date to exclude older results"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:136
+#: includes/admin/class-wpes-admin.php:137
 msgid "Posts per page"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:137
+#: includes/admin/class-wpes-admin.php:138
 msgid "Search Results Order"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:138
+#: includes/admin/class-wpes-admin.php:139
 msgid "Media Types"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:164
+#: includes/admin/class-wpes-admin.php:165
 msgid "The setting will be saved before you make any further changes."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:165
+#: includes/admin/class-wpes-admin.php:166
 msgid "No results found."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:166
+#: includes/admin/class-wpes-admin.php:167
 msgid "Select"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:179
+#: includes/admin/class-wpes-admin.php:180
 msgid "copied"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:237
+#: includes/admin/class-wpes-admin.php:238
 msgid "WPES for global search has been disabled."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:243
+#: includes/admin/class-wpes-admin.php:244
 msgid "WPES for global search has been enabled."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:248
+#: includes/admin/class-wpes-admin.php:249
 msgid "Settings has been changed to WordPress default search setting."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:253
+#: includes/admin/class-wpes-admin.php:254
 msgid "Select atleast one post type!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:258
+#: includes/admin/class-wpes-admin.php:259
 msgid "Select atleast one setting to search!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:263
+#: includes/admin/class-wpes-admin.php:264
 msgid "Date seems to be in invalid format!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:277
+#: includes/admin/class-wpes-admin.php:278
 msgid ""
 "Every field have OR relation with each other. e.g. if someone search for "
 "\"5um17\" then search results will show those items which have \"5um17\" as "
@@ -168,78 +168,78 @@ msgid ""
 "selected."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:311
-#: includes/class-wpes-search-widget.php:167
+#: includes/admin/class-wpes-admin.php:312
+#: includes/class-wpes-search-widget.php:166
 msgid "Global (default)"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:319
+#: includes/admin/class-wpes-admin.php:320
 msgid "Create New"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:324
+#: includes/admin/class-wpes-admin.php:325
 msgid "Edit Name"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:337
+#: includes/admin/class-wpes-admin.php:338
 msgid "Optimize for Products Search"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:350
+#: includes/admin/class-wpes-admin.php:351
 msgid "Search in Title"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:354
+#: includes/admin/class-wpes-admin.php:355
 msgid "Search in Content"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:358
+#: includes/admin/class-wpes-admin.php:359
 msgid "Search in Excerpt"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:383
+#: includes/admin/class-wpes-admin.php:384
 msgid "No meta key found!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:432
+#: includes/admin/class-wpes-admin.php:433
 msgid "No public taxonomy found!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:446
+#: includes/admin/class-wpes-admin.php:447
 msgid "Search in Author display name"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:447
+#: includes/admin/class-wpes-admin.php:448
 msgid ""
 "If checked then it will display those results whose Author \"Display name\" "
 "match the search terms."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:496
+#: includes/admin/class-wpes-admin.php:497
 msgid ""
 "Only select \"Variation\" if you want to display each variation as a "
 "separate item on the search result page."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:498
+#: includes/admin/class-wpes-admin.php:499
 msgid ""
 "If you are selecting Media post type then save the settings once to enable "
 "more media settings."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:505
+#: includes/admin/class-wpes-admin.php:506
 msgid "No public post type found!"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:518
+#: includes/admin/class-wpes-admin.php:519
 msgid "AND"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:519
+#: includes/admin/class-wpes-admin.php:520
 msgid "OR"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:524
+#: includes/admin/class-wpes-admin.php:525
 msgid ""
 "This option is disabled because you have selected \"Match the search term "
 "exactly\".  When using the exact match option, the sentence is not broken "
@@ -247,87 +247,87 @@ msgid ""
 "meaning."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:526
+#: includes/admin/class-wpes-admin.php:527
 msgid ""
 "Type of query relation between search terms. e.g. someone searches for \"my "
 "query\" then define the relation between \"my\" and \"query\". The default "
 "value is AND."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:541
+#: includes/admin/class-wpes-admin.php:542
 msgid ""
 "Contents will not appear in search results older than this date OR leave "
 "blank to disable this feature."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:553
+#: includes/admin/class-wpes-admin.php:554
 msgid ""
 "Number of posts to display on search result page OR leave blank for default "
 "value."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:565
+#: includes/admin/class-wpes-admin.php:566
 msgid "Relevance"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:566
+#: includes/admin/class-wpes-admin.php:567
 msgid "Date"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:567
+#: includes/admin/class-wpes-admin.php:568
 msgid "Last Modified Date"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:568
+#: includes/admin/class-wpes-admin.php:569
 msgid "Post Title"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:569
+#: includes/admin/class-wpes-admin.php:570
 msgid "Post Slug"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:570
+#: includes/admin/class-wpes-admin.php:571
 msgid "Post Type"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:571
+#: includes/admin/class-wpes-admin.php:572
 msgid "Number of Comments"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:572
+#: includes/admin/class-wpes-admin.php:573
 msgid "Random"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:577
+#: includes/admin/class-wpes-admin.php:578
 #. translators: %1$s: anchor tag opening, %2$s: anchor tag closed.
 msgid ""
 "Sort search results based on metadata of items. The default value is "
 "%1$sRelevance%2$s."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:581
+#: includes/admin/class-wpes-admin.php:582
 msgid "Descending"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:582
+#: includes/admin/class-wpes-admin.php:583
 msgid "Ascending"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:583
+#: includes/admin/class-wpes-admin.php:584
 msgid ""
 "Order the sorted search items in Descending or Ascending. Default is "
 "Descending."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:594
+#: includes/admin/class-wpes-admin.php:595
 msgid "Yes"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:595
+#: includes/admin/class-wpes-admin.php:596
 msgid "No"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:596
+#: includes/admin/class-wpes-admin.php:597
 msgid ""
 "Whether to match search term exactly or partially e.g. If someone search "
 "\"Word\" it will display items matching \"WordPress\" or \"Word\" but if "
@@ -335,21 +335,21 @@ msgid ""
 "default value is No."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:618
+#: includes/admin/class-wpes-admin.php:619
 msgid ""
 "Select the media types to limit the results by type. Leave blank to search "
 "all media types."
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:672
+#: includes/admin/class-wpes-admin.php:673
 msgid "Docs"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:675
+#: includes/admin/class-wpes-admin.php:676
 msgid "More Plugins"
 msgstr ""
 
-#: includes/admin/class-wpes-admin.php:724
+#: includes/admin/class-wpes-admin.php:725
 #. translators: %1$s: Plugin name, %2$s: recommended plugin anchor tag.
 msgid "%1$s recommends installing %2$s plugin to manage widgets."
 msgstr ""
@@ -543,39 +543,39 @@ msgstr ""
 msgid "Search Form"
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:131
+#: includes/class-wpes-search-widget.php:130
 msgid "WPES is not compatible with block-based widgets yet."
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:134
+#: includes/class-wpes-search-widget.php:133
 #. translators: %s: Link to widgets screen.
 msgid ""
 "You can access the <a href=\"%s\">classic widgets</a> screen to manage the "
 "widgets."
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:137
+#: includes/class-wpes-search-widget.php:136
 #. translators: %s: WordPress plugin anchor tag.
 msgid ""
 "You can install %s plugin to enable classic widgets screen without losing "
 "new widgets screen."
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:139
+#: includes/class-wpes-search-widget.php:138
 msgid ""
 "Also, you can send a request in the plugin support forum if you like WPES "
 "to provide support for block-based widgets."
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:147
+#: includes/class-wpes-search-widget.php:146
 msgid "Title:"
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:165
+#: includes/class-wpes-search-widget.php:164
 msgid "Setting Name:"
 msgstr ""
 
-#: includes/class-wpes-search-widget.php:180
+#: includes/class-wpes-search-widget.php:179
 #. translators: %s: URL
 msgid "To add new setting click <a href=\"%s\">here</a>."
 msgstr ""
